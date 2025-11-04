@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">MyPortfolio</h1>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero" id="home">
+        <h2>Hello, I'm <span>Your Name</span></h2>
+        <p>Frontend Developer | UI/UX Designer | Web Enthusiast</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </section>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <img src="Photo.jpg" alt="Profile Image" />
+        <div class="about-text">
+          <h3>Muhammad Faaiz</h3>
+          <p>
+            I am a passionate frontend developer specializing in creating
+            interactive and modern web applications. I love to design responsive
+            websites that look good on all devices!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Spotify Clone</h3>
+          <p>
+            A responsive music streaming web application inspired by Spotify.
+            Built using pure HTML, CSS, and JavaScript with a clean UI and
+            interactive music controls such as play, pause, seek bar, and
+            playlist switching. Designed to enhance front-end development and
+            DOM manipulation skills..
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Mega-Blogging App</h3>
+          <p>
+            A modern blogging platform developed using React.js and styled with
+            Tailwind CSS. Users can create, edit, and manage blog posts with a
+            seamless UI and real-time updates. Focused on component-based
+            architecture, routing, and responsive design.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Gym Management System</h3>
+          <p>
+            A desktop-based management system created in C# for handling gym
+            member registrations, subscriptions, and attendance tracking.
+            Includes secure data storage and CRUD functionalities to simplify
+            administrative tasks and improve operational efficiency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact Me</h2>
+
+      <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Your Message"
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </body>
+</html>
